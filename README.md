@@ -2,7 +2,7 @@
 
 **Phoenix Robotics | UNICAMP | 2024–2025**
 
-A low-cost robotic hockey platform developed for university robotics competitions. The project began with eight DC motors recovered from discarded printers and evolved from a cardboard prototype into a fleet of 3D-printed competition robots.
+A low-cost robotic hockey platform developed for robotics competitions. The project began with eight DC motors recovered from discarded printers and evolved from a cardboard prototype into a fleet of 3D-printed competition robots.
 
 <p align="center">
   <img src="assets/images/first_generation.jpg" alt="First generation of the 3D-printed hockey robot" width="35%">
@@ -61,7 +61,7 @@ The goal was to validate the concept experimentally while keeping manufacturing 
 <p align="center"><em>First functional prototype — July 2024.</em></p>
 
 <p align="center">
-  <img src="assets/images/remote_control_test.jpg" alt="DualShock controller during early radio-control testing" width="30%">
+  <img src="assets/images/remote_control_test.jpg" alt="DualShock controller during early radio-control testing" width="65%">
 </p>
 <p align="center"><em>Early remote-control testing.</em></p>
 
@@ -93,9 +93,8 @@ The robot continued to evolve after the initial tests. The following photographs
 
 <p align="center">
   <img src="assets/images/electronics.jpg" alt="Electronic modules and wiring used during development" width="36%">
-  <img src="assets/images/later_generation.jpg" alt="Later yellow hockey robot with an additional front mechanism" width="36%">
 </p>
-<p align="center"><em>Electronics and a later mechanical configuration — 2025.</em></p>
+<p align="center"><em>Electronics — 2025.</em></p>
 
 Detailed explanations of these later iterations and the competition hardware will be added as the documentation is expanded.
 
