@@ -5,8 +5,8 @@
 A low-cost robotic hockey platform developed for robotics competitions. The project began with eight DC motors recovered from discarded printers and evolved from a cardboard prototype into a fleet of 3D-printed competition robots.
 
 <p align="center">
-  <img src="assets/images/first_generation.jpg" alt="First generation of the 3D-printed hockey robot" width="35%">
-  <img src="assets/gifs/puck_control.gif" alt="Early test of robot mobility and puck handling" width="35%">
+  <img src="assets/images/first_generation.jpg" alt="First generation of the 3D-printed hockey robot" width="48%">
+  <img src="assets/gifs/puck_control.gif" alt="Early test of robot mobility and puck handling" width="48%">
 </p>
 <p align="center"><em>First 3D-printed robot and early functional testing — August 2024.</em></p>
 
@@ -56,12 +56,12 @@ The prototype integrated the two motors, the custom transmission and the availab
 The goal was to validate the concept experimentally while keeping manufacturing time, material consumption and cost low. Successful functional tests gave me the confidence to proceed with a fully designed robot.
 
 <p align="center">
-  <img src="assets/images/cardboard_prototype.jpg" alt="Functional cardboard prototype with improvised EVA wheels" width="65%">
+  <img src="assets/images/cardboard_prototype.jpg" alt="Functional cardboard prototype with improvised EVA wheels" width="55%">
 </p>
 <p align="center"><em>First functional prototype — July 2024.</em></p>
 
 <p align="center">
-  <img src="assets/images/remote_control_test.jpg" alt="DualShock controller during early radio-control testing" width="65%">
+  <img src="assets/images/remote_control_test.jpg" alt="DualShock controller during early radio-control testing" width="55%">
 </p>
 <p align="center"><em>Early remote-control testing.</em></p>
 
